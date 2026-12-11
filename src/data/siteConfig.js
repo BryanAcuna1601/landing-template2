@@ -30,6 +30,7 @@ export const siteConfig = {
   ],
   cta: { label: "Cotizar", href: "#contacto" },
   hero: {
+    eyebrow: "Atención en toda la Región Metropolitana",
     title: "Soluciones profesionales para tu negocio",
     subtitle:
       "Un texto breve que explica qué ofreces y por qué el visitante debería confiar en ti.",
@@ -39,6 +40,11 @@ export const siteConfig = {
       src: heroImage,
       alt: "Equipo de profesionales trabajando junto a un computador",
     },
+    stats: [
+      { value: "+10", label: "años de experiencia" },
+      { value: "+500", label: "clientes atendidos" },
+      { value: "24 h", label: "tiempo de respuesta" },
+    ],
   },
   services: {
     title: "Nuestros servicios",
