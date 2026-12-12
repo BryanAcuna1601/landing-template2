@@ -1,6 +1,6 @@
 function ServiceCard({ icon: Icon, title, description }) {
   return (
-    <article className="h-full bg-ink hover:bg-ink-soft p-8 transition-colors duration-300">
+    <article className="h-full bg-ink p-8">
       <Icon aria-hidden="true" strokeWidth={1.5} className="h-8 w-8 text-primary" />
       <h3 className="mt-6 font-display text-2xl font-medium text-white">{title}</h3>
       <p className="mt-3 text-white/70">{description}</p>

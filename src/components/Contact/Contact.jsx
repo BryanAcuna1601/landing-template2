@@ -112,7 +112,7 @@ function Contact() {
                       <Icon aria-hidden="true" className="h-6 w-6 text-primary" />
                     </span>
                     <div>
-                      <p className="text-xs uppercase tracking-[0.16em] text-ink/60">{label}</p>
+                      <p className="text-xs text-ink/60">{label}</p>
                       <p className="font-medium text-ink">{value}</p>
                     </div>
                   </>
@@ -215,7 +215,7 @@ function Contact() {
               <button
                 type="submit"
                 disabled={status === "sending"}
-                className="w-full rounded-sm bg-primary px-6 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-ink transition hover:bg-primary-dark disabled:cursor-not-allowed disabled:opacity-60"
+                className="w-full rounded-sm bg-primary px-6 py-4 text-sm font-semibold text-ink transition hover:bg-primary-dark disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status === "sending" ? sendingLabel : submitLabel}
               </button>

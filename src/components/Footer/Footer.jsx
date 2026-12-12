@@ -23,7 +23,7 @@ function Footer() {
           </div>
 
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary">Navegación</p>
+            <p className="text-sm font-semibold text-primary">Navegación</p>
             <ul className="mt-4 space-y-2 text-sm">
               {nav.map((item) => (
                 <li key={item.href}>
@@ -36,7 +36,7 @@ function Footer() {
           </div>
 
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary">Contacto</p>
+            <p className="text-sm font-semibold text-primary">Contacto</p>
             <ul className="mt-4 space-y-3 text-sm">
               {contact.info.map(({ icon: Icon, label, value }) => (
                 <li key={`${label}-${value}`} className="flex items-start gap-3">
@@ -52,7 +52,7 @@ function Footer() {
 
           {hasMap && (
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary">Ubicación</p>
+              <p className="text-sm font-semibold text-primary">Ubicación</p>
               <iframe
                 src={map.embedUrl}
                 title={map.title}
